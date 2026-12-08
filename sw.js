@@ -1,5 +1,5 @@
 const PREFIX='daley-games:'+self.registration.scope+':';
-const CACHE=PREFIX+'1.2-test-20261207-2';
+const CACHE=PREFIX+'1.2-usability-20261208-2';
 const ART=PREFIX+'environment-art-v1';
 const FILES=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./apple-touch-icon.png','./environments/bubble.webp','./environments/cloud1.webp','./environments/cloud2.webp','./environments/cloud3.webp','./environments/cloud4.webp','./environments/diamond-sky.webp','./environments/diamond.webp','./environments/fire-sky.webp','./environments/fire.webp','./environments/meadow-sky.webp','./environments/meadow.webp','./environments/rain.webp','./environments/snow-sky.webp','./environments/snow.webp'];
 const ROOT=new URL('./',self.registration.scope);
